@@ -1,14 +1,16 @@
-"""Kitchen Perfumery entry v3: test-batch diagnostic, one 10ml trial at 15%, strip reads on days 3/7/10."""
+"""Kitchen Perfumery entry v4: note-pyramid build, 30ml at 15%, 3.60g concentrate, 14-day maceration."""
 
 import os
 
-ENTRY = """Black Opium inspired-by, test first: make ONE 10ml trial, read it like a report card, then scale up. Public notes only.
-TRIAL: 1.20g concentrate + 6.80g perfumer's alcohol = 8.00g, about 10ml at 15%.
-CONCENTRATE: 0.30g vanilla absolute + 0.25g black coffee absolute + 0.15g jasmine absolute + 0.15g patchouli oil + 0.10g orange blossom absolute + 0.10g cedarwood oil + 0.10g pear accord + 0.05g pink pepper oil = 1.20g.
-1) Weigh on a 0.01g scale into a glass vial, stir, add alcohol, cap, shake 10 sec.
-2) Macerate dark 10 days, shake daily; spray a paper strip on days 3, 7 and 10, sniff at 5 min and 2h, write down coffee, flowers, dry-down.
-READ IT: coffee harsh at 2h = cut coffee 0.05g next batch; flowers gone by 5 min = add 0.05g jasmine; too sweet = vanilla down 0.05g, cedar up 0.05g. Change one thing only.
-3) Patch test inner elbow 24h before skin wear; stop if red or itchy. Flammable: no flame, keep from eyes and children. Scale x3 for 30ml once it reads right."""
+ENTRY = """Black Opium inspired-by by pyramid, 30ml eau de parfum, 15% concentrate, every note weighed. Original recipe from public notes.
+TOP (first 10 min): 0.25g pear accord + 0.15g pink pepper oil.
+HEART (white flowers): 0.45g jasmine absolute + 0.35g orange blossom absolute.
+BASE (the signature): 0.90g vanilla absolute + 0.70g black coffee absolute + 0.45g patchouli oil + 0.35g cedarwood oil.
+Concentrate totals 3.60g. Add 20.40g perfumer's alcohol for 24.00g total, about 30ml.
+1) Weigh base first, then heart, then top, on a 0.01g scale in glass; stir 1 min.
+2) Add alcohol in a thin stream, stir 30 sec, funnel into a 30ml spray bottle, cap and shake.
+3) Macerate 14 days dark and cool, shake daily the first week; the pear-pepper opening settles by day 7, coffee-vanilla by day 14.
+4) Patch test one spray inside the elbow and wait 24h; do not wear if red or itchy. Keep away from flame, eyes and broken skin. Label the bottle with the date, 15%, and every gram above."""
 
 
 def main():
