@@ -1,15 +1,14 @@
-"""Kitchen Perfumery entry v2: no-alcohol oil roller, 10ml at 20% in jojoba, 1.80g concentrate, 7-day rest."""
+"""Kitchen Perfumery entry v3: test-batch diagnostic, one 10ml trial at 15%, strip reads on days 3/7/10."""
 
 import os
 
-ENTRY = """Black Opium inspired-by oil roller, no alcohol: 10ml at 20% concentrate in jojoba, the forgiving first batch. Built only from the public notes.
-YOU NEED: 0.01g scale, small glass dish, 10ml roller bottle, golden jojoba oil.
-CONCENTRATE 1.80g: 0.45g vanilla absolute + 0.35g black coffee absolute + 0.25g jasmine absolute + 0.20g patchouli oil + 0.20g orange blossom absolute + 0.15g cedarwood oil + 0.10g pear accord + 0.10g pink pepper oil.
-1) Weigh concentrate into dish, stir with a glass rod until one colour.
-2) Add 7.20g jojoba, stir 30 sec. Total 9.00g, fills a 10ml roller.
-3) Pour in, press roller ball on, cap, roll between palms 10 sec. Label date and 20%.
-4) Rest dark 7 days, roll once daily; oil wears closer and softer than spray, coffee-vanilla first, white flowers after 10 min.
-5) Patch test inside wrist, wait 24h before wearing; stop if red or itchy. Keep off broken skin and away from eyes and children. Weigh, never count drops: absolutes vary too much per drop."""
+ENTRY = """Black Opium inspired-by, test first: make ONE 10ml trial, read it like a report card, then scale up. Public notes only.
+TRIAL: 1.20g concentrate + 6.80g perfumer's alcohol = 8.00g, about 10ml at 15%.
+CONCENTRATE: 0.30g vanilla absolute + 0.25g black coffee absolute + 0.15g jasmine absolute + 0.15g patchouli oil + 0.10g orange blossom absolute + 0.10g cedarwood oil + 0.10g pear accord + 0.05g pink pepper oil = 1.20g.
+1) Weigh on a 0.01g scale into a glass vial, stir, add alcohol, cap, shake 10 sec.
+2) Macerate dark 10 days, shake daily; spray a paper strip on days 3, 7 and 10, sniff at 5 min and 2h, write down coffee, flowers, dry-down.
+READ IT: coffee harsh at 2h = cut coffee 0.05g next batch; flowers gone by 5 min = add 0.05g jasmine; too sweet = vanilla down 0.05g, cedar up 0.05g. Change one thing only.
+3) Patch test inner elbow 24h before skin wear; stop if red or itchy. Flammable: no flame, keep from eyes and children. Scale x3 for 30ml once it reads right."""
 
 
 def main():
